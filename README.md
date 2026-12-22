@@ -4,6 +4,7 @@ Full-stack developer from Brazil, building web applications with TypeScript, Rea
 Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].
 Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6633cc?style=flat-square)](https://www.linkedin.com/in/marceloicampos/)
 [![Linkedin Badge](https://img.shields.io/badge/-Marcelo%20Campos-6633cc?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/marceloicampos/)](https://www.linkedin.com/in/marceloicampos/)
 [![website Badge](https://img.shields.io/badge/marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
 

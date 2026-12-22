@@ -5,7 +5,7 @@ Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].
 Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn%20Marcelo%20Campos-6633cc?style=flat-square)](https://www.linkedin.com/in/marceloicampos/)
-[![website Badge](https://img.shields.io/badge/Website%20marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
+[![website Badge](https://img.shields.io/badge/Website%20marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/about)
 
 <div style="display: inline-block">
   <img align="center" alt="logo HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
@@ -28,6 +28,7 @@ Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https:/
 - **[clone-tabnews-ia](https://github.com/marceloicampos/clone-tabnews-ia)** (in progress): TabNews clone built with AI agents, with CI running ESLint, Prettier and Vitest on every pull request. `Next.js` `React` `Vitest` · [Live demo](https://clone-tabnews-ia-pearl-six.vercel.app)
 - **[ignitelab-nestjs-prisma](https://github.com/marceloicampos/ignitelab-nestjs-prisma)**: Notifications API that sends, reads, counts and cancels notifications, with unit-tested use cases. `NestJS` `TypeScript` `Prisma`
 - **[springboot-todolist](https://github.com/marceloicampos/springboot-todolist)**: To-do list API with user accounts, authentication and bcrypt password hashing. `Java` `Spring Boot` `JPA`
+- **[app-docker-nodejs-mongo](https://github.com/marceloicampos/app-docker-nodejs-mongo)**: User profile app running on Docker Compose, with a CI workflow. `Docker` `Node.js` `MongoDB`
 
 <div align="left">
   <a href="https://github.com/marceloicampos">

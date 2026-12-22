@@ -1,4 +1,4 @@
-### Hi there 👋, Hi, I`m Marcelo Campos
+### Hi 👋, I`m Marcelo Campos
 
 Full-stack developer from Brazil, building web applications with TypeScript, React and Node.js.
 Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].

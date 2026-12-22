@@ -5,7 +5,7 @@ Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].
 Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn%20Marcelo%20Campos-6633cc?style=flat-square)](https://www.linkedin.com/in/marceloicampos/)
-[![website Badge](https://img.shields.io/badge/Web%20Site%20marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
+[![website Badge](https://img.shields.io/badge/Website%20marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
 
 <div style="display: inline-block">
   <img align="center" alt="logo HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">

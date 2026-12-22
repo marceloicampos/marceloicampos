@@ -1,8 +1,8 @@
-### Hi 👋, I`m Marcelo Campos
+### Hi 👋, I'm Marcelo Campos
 
 Full-stack developer from Brazil, building web applications with TypeScript, React and Node.js.
-Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].
-Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
+Currently focused on backend APIs with Node.js and Docker.
+Open to remote full-stack roles. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn%20Marcelo%20Campos-6633cc?style=flat-square)](https://www.linkedin.com/in/marceloicampos/)
 [![website Badge](https://img.shields.io/badge/Website%20marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/about)

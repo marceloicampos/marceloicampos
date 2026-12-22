@@ -1,4 +1,8 @@
-### Hi there 👋, My name is Marcelo Campos
+### Hi there 👋, Hi, I`m Marcelo Campos
+
+Full-stack developer from Brazil, building web applications with TypeScript, React and Node.js.
+Currently focused on [foco atual, ex.: backend APIs with Node.js and Docker].
+Open to [objetivo, ex.: remote full-stack roles]. Reach me on [LinkedIn](https://www.linkedin.com/in/marceloicampos/).
 
 [![Linkedin Badge](https://img.shields.io/badge/-Marcelo%20Campos-6633cc?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/marceloicampos/)](https://www.linkedin.com/in/marceloicampos/)
 [![website Badge](https://img.shields.io/badge/marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
@@ -18,6 +22,12 @@
   <img align="center" alt="logo Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
   <img align="center" alt="logo Vscode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
   </div><br>
+
+## Featured projects
+
+- **[clone-tabnews-ia](https://github.com/marceloicampos/clone-tabnews-ia)** (in progress): TabNews clone built with AI agents, with CI running ESLint, Prettier and Vitest on every pull request. `Next.js` `React` `Vitest` · [Live demo](https://clone-tabnews-ia-pearl-six.vercel.app)
+- **[ignitelab-nestjs-prisma](https://github.com/marceloicampos/ignitelab-nestjs-prisma)**: Notifications API that sends, reads, counts and cancels notifications, with unit-tested use cases. `NestJS` `TypeScript` `Prisma`
+- **[springboot-todolist](https://github.com/marceloicampos/springboot-todolist)**: To-do list API with user accounts, authentication and bcrypt password hashing. `Java` `Spring Boot` `JPA`
 
 <div align="left">
   <a href="https://github.com/marceloicampos">

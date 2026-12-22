@@ -3,7 +3,7 @@
 [![Linkedin Badge](https://img.shields.io/badge/-Marcelo%20Campos-6633cc?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/marceloicampos/)](https://www.linkedin.com/in/marceloicampos/)
 [![website Badge](https://img.shields.io/badge/marceloicampos.com-6633cc?style=flat-square&link=https://marceloicampos.com/)](https://marceloicampos.com/)
 
-<div style="display: inline_block">
+<div style="display: inline-block">
   <img align="center" alt="logo HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="logo CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="logo Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
@@ -19,10 +19,11 @@
   <img align="center" alt="logo Vscode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
   </div><br>
 
-<div align="justify">
+<div align="left">
   <a href="https://github.com/marceloicampos">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=marceloicampos&show_icons=true&theme=dark&include_all_commits=false&count_private=true"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marceloicampos&layout=compact&langs_count=8&theme=dark"/>
+  </a>
 </div>
 
 <!--
